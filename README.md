@@ -26,11 +26,18 @@ data/raw/         données brutes NASA (non modifiées, compressées gzip)
 data/external/    datasets externes (limites des États US, météo…)
 data/processed/   cache parquet généré par le notebook (non versionné)
 docs/             consignes du projet
-notebooks/        notebook livrable (autonome : contient le code de toutes les fonctions)
+notebooks/        Maigre_notebook.ipynb (livrable, FR) et Michelon_notebook.ipynb (copie en anglais)
 src/wildfire/     code source par module (chargement, exploration, requêtes, dashboard)
 scripts/          build_notebook.py (recopie src/ dans le notebook), run_dashboard.py
 reports/          figures, export du dashboard, slides
 ```
+
+## Livrables
+| Livrable | Fichier |
+|---|---|
+| Notebook | [`notebooks/Maigre_notebook.ipynb`](notebooks/Maigre_notebook.ipynb) (version anglaise : [`notebooks/Michelon_notebook.ipynb`](notebooks/Michelon_notebook.ipynb)) |
+| Slides | [`reports/Maigre_slides.pdf`](reports/Maigre_slides.pdf) |
+| Dashboard | [`reports/Maigre_dashboard.html`](reports/Maigre_dashboard.html), [`reports/Maigre_dashboard.pdf`](reports/Maigre_dashboard.pdf) (version anglaise : [`reports/Michelon_dashboard.html`](reports/Michelon_dashboard.html)) |
 
 ## Code : `src/` et notebook
 Le code est écrit dans `src/wildfire/` (un module par étape, plus simple pour travailler à plusieurs).
@@ -63,4 +70,5 @@ jupyter notebook notebooks/
 - [x] 3. Requêtes — Q1 agrégation · Q2 motifs fréquents · Q3 prévision · Q4 clustering spatial
 - [x] 4. Dashboard Dash + export HTML/PDF
 - [x] 5. Notebook final autonome
-- [ ] 6. Slides & répétition de la démo
+- [x] 6. Slides ([`reports/Maigre_slides.pdf`](reports/Maigre_slides.pdf))
+- [ ] 7. Répétition de la démo
